@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIT Code Inventor</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1>MIT Code Inventor</h1>
+    <button onclick="saveProject()">Salvar Projeto</button>
+    <button onclick="loadProject()">Carregar Projeto</button>
+</header>
+
+<div id="main">
+
+    <!-- Painel esquerdo (componentes) -->
+    <aside id="components">
+        <h2>Componentes</h2>
+        <button onclick="addComponent('Texto')">Label</button>
+        <button onclick="addComponent('Botao')">Botão</button>
+        <button onclick="addComponent('Entrada')">Caixa de Texto</button>
+    </aside>
+
+    <!-- Centro (visualizador) -->
+    <section id="viewer">
+        <h2>Tela do App</h2>
+        <div id="screen"></div>
+    </section>
+
+    <!-- Painel direito (editor de código) -->
+    <aside id="editor">
+        <h2>Editor de Código</h2>
+        <textarea id="codeArea" placeholder="Selecione um componente"></textarea>
+        <button onclick="applyCode()">Aplicar Código</button>
+    </aside>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
